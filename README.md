@@ -4,6 +4,18 @@ Treasure Island, by Mr. Micro for Sinclair Research, on the ZX Spectrum Next. Th
 
 You are Jim Hawkins. Get past the men on the dock, cross the ship, and find the treasure in the 64 rooms of the island.
 
+<img src="docs/screenshots/pirate.png" width="256" height="192" alt="Jim throws a cutlass at a pirate on the north shore of the island"> <img src="docs/screenshots/ship.png" width="320" height="256" alt="Jim jumps across the ship, over the rats and under the arms of sleeping pirates"> <img src="docs/screenshots/key.png" width="256" height="192" alt="Jim beside the key, with a pirate behind the palms">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Treasure Island Enhancer](https://spun.nextbestnetwork.com/catalogue/vkkn30). On a Next with SPUN:
+
+```
+.spun get vkkn30
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/vkkn30/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/treasure_island](https://www.stalepixels.com/dev/spooge/treasure_island/).
+
 ## Play
 
 You need a ZX Spectrum Next with 1 MB or more, and `TreasureIsland.nex`.
