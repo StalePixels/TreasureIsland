@@ -1,0 +1,2052 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x7148",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 7193,
+     "length": 35250
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "land",
+   "region": "game",
+   "page": 54,
+   "pages": 15,
+   "pictures": [
+    "block",
+    "over"
+   ]
+  },
+  {
+   "name": "cast",
+   "region": "game",
+   "page": 70,
+   "pages": 7,
+   "pictures": [
+    "jim",
+    "armed",
+    "guard",
+    "guardb",
+    "cutlass",
+    "walker",
+    "arm",
+    "thing",
+    "sword",
+    "silver"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "land",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "cast",
+   "first": 0,
+   "count": 256
+  }
+ ],
+ "pictures": [
+  {
+   "id": "block/01",
+   "region": "game",
+   "address": "0x8000",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/02",
+   "region": "game",
+   "address": "0x8090",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/03",
+   "region": "game",
+   "address": "0x8120",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/04",
+   "region": "game",
+   "address": "0x81B0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/05",
+   "region": "game",
+   "address": "0x8240",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/06",
+   "region": "game",
+   "address": "0x82D0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/07",
+   "region": "game",
+   "address": "0x8360",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/08",
+   "region": "game",
+   "address": "0x83F0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/09",
+   "region": "game",
+   "address": "0x8480",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/10",
+   "region": "game",
+   "address": "0x8510",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/11",
+   "region": "game",
+   "address": "0x85A0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/12",
+   "region": "game",
+   "address": "0x8630",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/13",
+   "region": "game",
+   "address": "0x86C0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/14",
+   "region": "game",
+   "address": "0x8750",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/15",
+   "region": "game",
+   "address": "0x87E0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/16",
+   "region": "game",
+   "address": "0x8870",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/17",
+   "region": "game",
+   "address": "0x8900",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/18",
+   "region": "game",
+   "address": "0x8990",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/19",
+   "region": "game",
+   "address": "0x8A20",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/20",
+   "region": "game",
+   "address": "0x8AB0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/21",
+   "region": "game",
+   "address": "0x8B40",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/22",
+   "region": "game",
+   "address": "0x8BD0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/23",
+   "region": "game",
+   "address": "0x8C60",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/24",
+   "region": "game",
+   "address": "0x8CF0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/25",
+   "region": "game",
+   "address": "0x8D80",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/26",
+   "region": "game",
+   "address": "0x8E10",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/27",
+   "region": "game",
+   "address": "0x8EA0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/28",
+   "region": "game",
+   "address": "0x8F30",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/29",
+   "region": "game",
+   "address": "0x8FC0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/30",
+   "region": "game",
+   "address": "0x9050",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/31",
+   "region": "game",
+   "address": "0x90E0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/32",
+   "region": "game",
+   "address": "0x9170",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/33",
+   "region": "game",
+   "address": "0x9200",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/34",
+   "region": "game",
+   "address": "0x9290",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/35",
+   "region": "game",
+   "address": "0x9320",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/36",
+   "region": "game",
+   "address": "0x93B0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/37",
+   "region": "game",
+   "address": "0x9440",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/38",
+   "region": "game",
+   "address": "0x94D0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/39",
+   "region": "game",
+   "address": "0x9560",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/40",
+   "region": "game",
+   "address": "0x95F0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/41",
+   "region": "game",
+   "address": "0x9680",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/42",
+   "region": "game",
+   "address": "0x9710",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/43",
+   "region": "game",
+   "address": "0x97A0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/44",
+   "region": "game",
+   "address": "0x9830",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/45",
+   "region": "game",
+   "address": "0x98C0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/46",
+   "region": "game",
+   "address": "0x9950",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/47",
+   "region": "game",
+   "address": "0x99E0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/48",
+   "region": "game",
+   "address": "0x9A70",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/49",
+   "region": "game",
+   "address": "0x9B00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/50",
+   "region": "game",
+   "address": "0x9B90",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/51",
+   "region": "game",
+   "address": "0x9C20",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/52",
+   "region": "game",
+   "address": "0x9CB0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/53",
+   "region": "game",
+   "address": "0x9D40",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/54",
+   "region": "game",
+   "address": "0x9DD0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/55",
+   "region": "game",
+   "address": "0x9E60",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/56",
+   "region": "game",
+   "address": "0x9EF0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/57",
+   "region": "game",
+   "address": "0x9F80",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/58",
+   "region": "game",
+   "address": "0xA010",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/59",
+   "region": "game",
+   "address": "0xA0A0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/60",
+   "region": "game",
+   "address": "0xA130",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/61",
+   "region": "game",
+   "address": "0xA1C0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/62",
+   "region": "game",
+   "address": "0xA250",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/63",
+   "region": "game",
+   "address": "0xA2E0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/64",
+   "region": "game",
+   "address": "0xA370",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/65",
+   "region": "game",
+   "address": "0xA400",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/66",
+   "region": "game",
+   "address": "0xA490",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/67",
+   "region": "game",
+   "address": "0xA520",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/68",
+   "region": "game",
+   "address": "0xA5B0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/69",
+   "region": "game",
+   "address": "0xA640",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/70",
+   "region": "game",
+   "address": "0xA6D0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/71",
+   "region": "game",
+   "address": "0xA760",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/72",
+   "region": "game",
+   "address": "0xA7F0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/73",
+   "region": "game",
+   "address": "0xA880",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/74",
+   "region": "game",
+   "address": "0xA910",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/75",
+   "region": "game",
+   "address": "0xA9A0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/76",
+   "region": "game",
+   "address": "0xAA30",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/77",
+   "region": "game",
+   "address": "0xAAC0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/78",
+   "region": "game",
+   "address": "0xAB50",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/79",
+   "region": "game",
+   "address": "0xABE0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/80",
+   "region": "game",
+   "address": "0xAC70",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/81",
+   "region": "game",
+   "address": "0xAD00",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/82",
+   "region": "game",
+   "address": "0xAD90",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/83",
+   "region": "game",
+   "address": "0xAE20",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/84",
+   "region": "game",
+   "address": "0xAEB0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/85",
+   "region": "game",
+   "address": "0xAF40",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/86",
+   "region": "game",
+   "address": "0xAFD0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/87",
+   "region": "game",
+   "address": "0xB060",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/88",
+   "region": "game",
+   "address": "0xB0F0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/89",
+   "region": "game",
+   "address": "0xB180",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "block/90",
+   "region": "game",
+   "address": "0xB210",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 144,
+   "sets": [
+    "land"
+   ]
+  },
+  {
+   "id": "jim/00",
+   "region": "game",
+   "address": "0x79CD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/01",
+   "region": "game",
+   "address": "0x7A15",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/02",
+   "region": "game",
+   "address": "0x7A5D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/03",
+   "region": "game",
+   "address": "0x7AA5",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/04",
+   "region": "game",
+   "address": "0x7AED",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/05",
+   "region": "game",
+   "address": "0x7B35",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/06",
+   "region": "game",
+   "address": "0x7B7D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/07",
+   "region": "game",
+   "address": "0x7BC5",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/08",
+   "region": "game",
+   "address": "0x7C0D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/09",
+   "region": "game",
+   "address": "0x7C55",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/10",
+   "region": "game",
+   "address": "0x7C9D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/11",
+   "region": "game",
+   "address": "0x7CE5",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/12",
+   "region": "game",
+   "address": "0x7D2D",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/13",
+   "region": "game",
+   "address": "0x7D75",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/14",
+   "region": "game",
+   "address": "0x7DBD",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "jim/15",
+   "region": "game",
+   "address": "0x7E05",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/00",
+   "region": "game",
+   "address": "0xC83A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/01",
+   "region": "game",
+   "address": "0xC882",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/02",
+   "region": "game",
+   "address": "0xC8CA",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/03",
+   "region": "game",
+   "address": "0xC912",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/04",
+   "region": "game",
+   "address": "0xC95A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/05",
+   "region": "game",
+   "address": "0xC9A2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/06",
+   "region": "game",
+   "address": "0xC9EA",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/07",
+   "region": "game",
+   "address": "0xCA32",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/08",
+   "region": "game",
+   "address": "0xCA7A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/09",
+   "region": "game",
+   "address": "0xCAC2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/10",
+   "region": "game",
+   "address": "0xCB0A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/11",
+   "region": "game",
+   "address": "0xCB52",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/12",
+   "region": "game",
+   "address": "0xCB9A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/13",
+   "region": "game",
+   "address": "0xCBE2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/14",
+   "region": "game",
+   "address": "0xCC2A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "armed/15",
+   "region": "game",
+   "address": "0xCC72",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guard/00",
+   "region": "game",
+   "address": "0xD14E",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guard/01",
+   "region": "game",
+   "address": "0xD196",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guard/02",
+   "region": "game",
+   "address": "0xD1DE",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guard/03",
+   "region": "game",
+   "address": "0xD226",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guardb/00",
+   "region": "game",
+   "address": "0xD4B8",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guardb/01",
+   "region": "game",
+   "address": "0xD500",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guardb/02",
+   "region": "game",
+   "address": "0xD548",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "guardb/03",
+   "region": "game",
+   "address": "0xD590",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/00",
+   "region": "game",
+   "address": "0xD82C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/01",
+   "region": "game",
+   "address": "0xD874",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/02",
+   "region": "game",
+   "address": "0xD8BC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/03",
+   "region": "game",
+   "address": "0xD904",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/04",
+   "region": "game",
+   "address": "0xD94C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/05",
+   "region": "game",
+   "address": "0xD994",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/06",
+   "region": "game",
+   "address": "0xD9DC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/07",
+   "region": "game",
+   "address": "0xDA24",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/08",
+   "region": "game",
+   "address": "0xDA6C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/09",
+   "region": "game",
+   "address": "0xDAB4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/10",
+   "region": "game",
+   "address": "0xDAFC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/11",
+   "region": "game",
+   "address": "0xDB44",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/12",
+   "region": "game",
+   "address": "0xDB8C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/13",
+   "region": "game",
+   "address": "0xDBD4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/14",
+   "region": "game",
+   "address": "0xDC1C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cutlass/15",
+   "region": "game",
+   "address": "0xDC64",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/00",
+   "region": "game",
+   "address": "0xDCCA",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/01",
+   "region": "game",
+   "address": "0xDD12",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/02",
+   "region": "game",
+   "address": "0xDD5A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/03",
+   "region": "game",
+   "address": "0xDDA2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/04",
+   "region": "game",
+   "address": "0xDDEA",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/05",
+   "region": "game",
+   "address": "0xDE32",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/06",
+   "region": "game",
+   "address": "0xDE7A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "walker/07",
+   "region": "game",
+   "address": "0xDEC2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "arm/00",
+   "region": "game",
+   "address": "0xDF14",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "arm/01",
+   "region": "game",
+   "address": "0xDF5C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "arm/02",
+   "region": "game",
+   "address": "0xDFA4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "arm/03",
+   "region": "game",
+   "address": "0xDFEC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "thing/00",
+   "region": "game",
+   "address": "0xE034",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "thing/01",
+   "region": "game",
+   "address": "0xE07C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "thing/02",
+   "region": "game",
+   "address": "0xE0C4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "thing/03",
+   "region": "game",
+   "address": "0xE10C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "thing/04",
+   "region": "game",
+   "address": "0xE154",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "sword/00",
+   "region": "game",
+   "address": "0xE4BE",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 20,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/00",
+   "region": "game",
+   "address": "0xCCC4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/01",
+   "region": "game",
+   "address": "0xCD0C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/02",
+   "region": "game",
+   "address": "0xCD54",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/03",
+   "region": "game",
+   "address": "0xCD9C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/04",
+   "region": "game",
+   "address": "0xCDE4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/05",
+   "region": "game",
+   "address": "0xCE2C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/06",
+   "region": "game",
+   "address": "0xCE74",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/07",
+   "region": "game",
+   "address": "0xCEBC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/08",
+   "region": "game",
+   "address": "0xCF04",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/09",
+   "region": "game",
+   "address": "0xCF4C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/10",
+   "region": "game",
+   "address": "0xCF94",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/11",
+   "region": "game",
+   "address": "0xCFDC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/12",
+   "region": "game",
+   "address": "0xD024",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/13",
+   "region": "game",
+   "address": "0xD06C",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/14",
+   "region": "game",
+   "address": "0xD0B4",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "silver/15",
+   "region": "game",
+   "address": "0xD0FC",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "over/letters",
+   "region": "game",
+   "address": "0x71CA",
+   "kind": "screen",
+   "width_bytes": 32,
+   "height": 64,
+   "sets": [
+    "land"
+   ]
+  }
+ ],
+ "data": []
+}
